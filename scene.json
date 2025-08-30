@@ -1,0 +1,51 @@
+{
+  "ecs7": true,
+  "runtimeVersion": "7",
+  "display": {
+    "title": "flower-garden",
+    "favicon": "favicon_asset",
+    "description": "A flower garden where you can pick up and place flowers on the base collider",
+    "navmapThumbnail": ""
+  },
+  "contact": {
+    "name": "author-name",
+    "email": ""
+  },
+  "owner": "",
+  "scene": {
+    "parcels": [
+      "73,-7",
+      "74,-7",
+      "73,-6",
+      "74,-6"
+    ],
+    "base": "73,-7"
+  },
+  "requiredPermissions": [],
+  "main": "bin/game.js",
+  "tags": [],
+  "spawnPoints": [
+    {
+      "name": "spawn1",
+      "default": true,
+      "position": {
+        "x": 16,
+        "y": 0,
+        "z": 16
+      },
+      "cameraTarget": {
+        "x": 16,
+        "y": 1,
+        "z": 24
+      }
+    }
+  ],
+  "name": "flower-garden",
+  "worldConfiguration": {
+    "name": "boedo.dcl.eth"
+  },
+  "featureToggles": {
+    "voiceChat": "enabled",
+    "portableExperiences": "enabled"
+  }
+}
